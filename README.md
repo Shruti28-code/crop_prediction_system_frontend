@@ -1,16 +1,55 @@
-# React + Vite
+# Crop Prediction System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **machine learning-based web application** that predicts the most suitable crop to grow based on environmental and soil parameters.  
+This system integrates a **Random Forest model** trained on the **Crop Prediction Dataset from Kaggle**, with a modern **React + Tailwind CSS** frontend and a **Python (FastAPI)** backend.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Predicts the best crop to cultivate using input parameters like:
+- Nitrogen (N)
+- Phosphorus (P)
+- Potassium (K)
+- Temperature
+- Humidity
+- pH
+- Rainfall
+- Machine Learning model trained using **Random Forest Classifier**
+- Fast, lightweight API built with **FastAPI**
+- Interactive UI built with **React** and **Tailwind CSS**
+- Model trained on **Google Colab** using **Kaggle dataset**
+- Real-time prediction with smooth frontend-backend integration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Machine Learning Model
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Algorithm:** Random Forest Classifier
+- **Dataset:** [Crop Recommendation Dataset – Kaggle](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset)
+- **Training Environment:** Google Colab
+- **Libraries Used:**
+  - `pandas`, `numpy`
+  - `scikit-learn`
+  - `joblib` (for saving and loading model)
+
+### Model Workflow
+
+1. Load dataset and preprocess features(if required).
+2. Split into training and testing sets.
+3. Train the Random Forest model.
+4. Evaluate performance using accuracy and classification metrics.
+5. Save trained model using `joblib` for deployment.
+
+---
+
+## Tech Stack
+
+| Layer              | Technology Used                    |
+| ------------------ | ---------------------------------- |
+| **Frontend**       | React, Tailwind CSS                |
+| **Backend**        | FastAPI                            |
+| **Model Training** | Python, Scikit-learn, Google Colab |
+| **Deployment**     | FastAPI + React (Local/Cloud)      |
+
+---

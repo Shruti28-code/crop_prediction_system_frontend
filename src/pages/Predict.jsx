@@ -150,9 +150,9 @@ export default function Predict() {
                         </h2>
 
                         {[
-                            { label: "Nitrogen (N)", name: "nitrogen", max: 100, icon: "⚛️" },
-                            { label: "Phosphorus (P)", name: "phosphorus", max: 100, icon: "💎" },
-                            { label: "Potassium (K)", name: "potassium", max: 100, icon: "✨" },
+                            { label: "Nitrogen (N)", name: "nitrogen", max: 140, icon: "⚛️" },
+                            { label: "Phosphorus (P)", name: "phosphorus", max: 145, icon: "💎" },
+                            { label: "Potassium (K)", name: "potassium", max: 205, icon: "✨" },
                             { label: "Temperature (°C)", name: "temperature", max: 50, icon: "🌡️" },
                             { label: "Humidity (%)", name: "humidity", max: 100, icon: "💧" },
                             { label: "pH Level", name: "ph", max: 14, step: 0.1, icon: "⚗️" },
